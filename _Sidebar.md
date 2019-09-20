@@ -1,4 +1,4 @@
-[_Green Luma Reborn_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#green-luma-reborn)
+[_**Green Luma Reborn**_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#green-luma-reborn)
 1. [_O que é?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#o-que-%C3%A9-o-green-luma-reborn)
 2. [_Como funciona?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#okay-ent%C3%A3o-como-isso-funciona)
 3. [_Quantos jogos/DLC's posso adicionar?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#existe-um-limite-para-quantos-jogosdlcs-posso-adicionar)
