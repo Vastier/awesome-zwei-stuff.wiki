@@ -1,0 +1,1 @@
+[Tutoriais](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais) - De alguns dos programas que estão na lista que utilizamos.
