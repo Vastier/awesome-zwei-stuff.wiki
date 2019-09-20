@@ -5,3 +5,8 @@
 4. [_Como adicionar DLC's?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#como-a-adi%C3%A7%C3%A3o-dos-dlcs-funcionam)
 5. [_Posso ser banido?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#posso-ser-banido-por-usar-o-green-luma-reborn)
 6. [_Como instalar?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#como-instalar-o-green-luma-reborn)
+
+[_**Parsec**_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#parsec)
+1. [_O que é?_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#o-que-exatamente-%C3%A9-o-parsec)
+2. [_Curiosidade_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#curiosidade)
+3. [_Fontes_](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais#fontes-parsecsoftware-parsec)
