@@ -43,3 +43,14 @@ Para adicionar jogos no Green Luma Reborn, você pode usar [essa página](https:
 _Tradução sobre o GLR retirada [daqui](https://github.com/linkthehylian/GreenLuma-Reborn-App/wiki/FaQ#how-does-adding-dlc-work-), tradução sobre a instalação retirada [daqui](https://www.mpgh.net/forum/showthread.php?t=1340192)._
 > _(Ambas traduções foram feitas por [mim](https://github.com/willy-r), meu Inglês não é lá essas coisas mas quebra um galho)._
 ***
+- # [Parsec](https://github.com/Vastier/awesome-zwei-stuff#steam)
+## O que exatamente é o _Parsec_?
+O Parsec é um aplicativo de captura de desktop usado principalmente para jogos baseados na nuvem por meio de streaming de vídeo. Usando o Parsec, um usuário pode transmitir imagens de videogames através de uma conexão com a Internet, permitindo executar um jogo no PC, mas reproduzi-lo remotamente. O Parsec também pode ser usado como software de compartilhamento de desktop de baixa latência. Um aplicativo proprietário de freeware, o Parsec está disponível na maioria dos sistemas operacionais modernos.
+O Parsec fornece uma interface de usuário simples para provisionar e conectar-se a máquinas virtuais pré-configuradas hospedadas pelo **Amazon Web Services** e **Paperspace**.
+>- [Aqui](https://youtu.be/STwNazHrtEE) tem um vídeo do [Diolinux](https://www.youtube.com/channel/UCEf5U1dB5a2e2S-XUlnhxSA) explicando um pouco melhor sobre o Parsec e toda a sua tecnologia interna.
+
+## Curiosidade
+> O nome _Parsec_ é também uma unidade de distância usada em trabalhos científicos de astronomia para representar **distâncias estelares**. A palavra parsec surgiu da contração das palavras "_paralax_" (paralaxe) e "_second_" (segundo). A palavra surgiu pela primeira vez em um artigo astronômico em 1913, numa nota de rodapé, na qual [Frank Dyson](https://pt.wikipedia.org/wiki/Frank_Dyson) expressa preocupação em adotar um nome para representar a distância das estrelas a partir de suas paralaxes. Dyson sugere o nome _astron_, mas informa que [Carl Charlier](https://pt.wikipedia.org/wiki/Carl_Charlier) propôs o termo siriômetro e que [Herbert Hall Turner](https://pt.wikipedia.org/wiki/Herbert_Hall_Turner) sugeriu parsec, que acabou por se tornar o nome da unidade.
+**_Talvez por isso o Software de mesmo nome e todo o seu significado, achei interessante._**
+
+##### _Fontes: [Parsec(Software)](https://en.wikipedia.org/wiki/Parsec_(software)), [Parsec](https://pt.wikipedia.org/wiki/Parsec)_
