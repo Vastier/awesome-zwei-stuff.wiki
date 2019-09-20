@@ -43,7 +43,7 @@ Para adicionar jogos no Green Luma Reborn, você pode usar [essa página](https:
 _Tradução sobre o GLR retirada [daqui](https://github.com/linkthehylian/GreenLuma-Reborn-App/wiki/FaQ#how-does-adding-dlc-work-), tradução sobre a instalação retirada [daqui](https://www.mpgh.net/forum/showthread.php?t=1340192)._
 > _(Ambas traduções foram feitas por [mim](https://github.com/willy-r), meu Inglês não é lá essas coisas mas quebra um galho)._
 ***
-- # [Parsec](https://github.com/Vastier/awesome-zwei-stuff#steam)
+- # [Parsec](https://github.com/Vastier/awesome-zwei-stuff#parsec)
 ## O que exatamente é o _Parsec_?
 O Parsec é um aplicativo de captura de desktop usado principalmente para jogos baseados na nuvem por meio de streaming de vídeo. Usando o Parsec, um usuário pode transmitir imagens de videogames através de uma conexão com a Internet, permitindo executar um jogo no PC, mas reproduzi-lo remotamente. O Parsec também pode ser usado como software de compartilhamento de desktop de baixa latência. Um aplicativo proprietário de freeware, o Parsec está disponível na maioria dos sistemas operacionais modernos.
 O Parsec fornece uma interface de usuário simples para provisionar e conectar-se a máquinas virtuais pré-configuradas hospedadas pelo **Amazon Web Services** e **Paperspace**.
