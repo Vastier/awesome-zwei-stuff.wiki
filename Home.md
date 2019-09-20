@@ -1,0 +1,4 @@
+## Welcome to the Awesome Zwei Stuff!
+Nesta página você encontrará alguns recursos e informações extras sobre a nossa incrível lista feita por [mim](https://github.com/willy-r) e pelo [Iabo](https://github.com/Vastier), além é claro da colaboração de todos os nossos amigos que durante um tempo foi juntando [nesta lista](https://docs.google.com/document/d/1xYQSxIhp5YMptyxj46ZVu8lxM_ipJ5IXplNQue4R3So/edit) sites, recursos, programas, tudo que era e ainda é utilizado por nós. Foi então que um dia surgiu a idéia do Iabo de criar este repositório para deixar as coisas mais organizadas, e como ainda é algo "_recente_", essa gigantesca e colaborativa lista irá aos poucos ficando cada vez maior!
+
+### [Tutoriais](https://github.com/Vastier/awesome-zwei-stuff/wiki/Tutoriais) - De alguns dos programas que estão na lista.
